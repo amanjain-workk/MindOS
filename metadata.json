@@ -1,0 +1,6 @@
+{
+  "name": "Mind OS",
+  "description": "An interactive digital consciousness showcasing the mind, ideas, and work of Aman Jain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
